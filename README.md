@@ -23,38 +23,18 @@
 
 # Hello, World! 👋
 
-I'm Zeyneb, an aspiring Electrical Engineering student with a passion for Embedded Systems and AI. Welcome to my GitHub playground!
+I'm Zeyneb, an Electrical Engineer with a passion for Power Systems and AI. Welcome to my GitHub playground!
 
 ## 🧠 About Me
 
 - 🎓 Studying Electrical Engineering
-- 💡 Passionate about Embedded Systems and AI
+- 💡 Passionate about Power Systems and AI
 - 🚀 Constantly learning and experimenting with new technologies
-
-
-## 🔍 Current Focus
-
-- 🤖 Exploring the synergy between AI and Embedded Systems
-- 🌱 Always learning and experimenting with new technologies
-
-## Projects
-
-Here are a few projects that showcase my skills and interests:
-
-1. [Loan Prediction](https://github.com/zby-zy/loan-prediction)
-2. [Mini C Projects](https://github.com/zby-zy/mini-c-projects)
-3. [Nostalgic Snake Game](https://github.com/zby-zy/mini-c-projects)
-
-Feel free to check out the repositories for more details!
 
 ## Connect with Me
 
 
 - 💼 [LinkedIn Profile](https://www.linkedin.com/in/zynbbayrak/)
-
-Let's connect and build something amazing together! 💡🚀
-
-
 <br>
 
 
