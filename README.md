@@ -27,18 +27,14 @@ I'm Zeyneb, an Electrical Engineer with a passion for Power Systems and AI. Welc
 
 ## 🧠 About Me
 
-- 🎓 Studying Electrical Engineering
 - 💡 Passionate about Power Systems and AI
 - 🚀 Constantly learning and experimenting with new technologies
 
 ## Connect with Me
 
-
 - 💼 [LinkedIn Profile](https://www.linkedin.com/in/zynbbayrak/)
 <br>
 
-
-  
 <!--
 # :fire: My Stats
 
