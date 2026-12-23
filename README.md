@@ -1,45 +1,26 @@
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:b8c0dd,50:d9cde6,100:f6d3dc&height=4" />
+</p>
 
-<!--<div id="header" align="center">
-  <img src="https://github.com/zby-zy/zby-zy/assets/85934122/c0133af4-9e2a-4385-af09-e9f9c5b22db3)" width="300"/>
-</div>-->
-<!--<div id="badges" align="center">
-  <a href="https://www.linkedin.com/in/zynbbayrak/">
-    <img src="https://img.shields.io/badge/LinkedIn-lightgray?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-  <a href="https://www.kaggle.com/zeynebbayrak">
-    <img src="https://img.shields.io/badge/Kaggle-lightgray?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle Badge"/>
-  </a>
-  <a href="https://bitbucket.org/zynbbayrak/">
-    <img src="https://img.shields.io/badge/Bitbucket-lightgray?style=for-the-badge&logo=bitbucket&logoColor=white" alt="Bitbucket Badge"/>
-  </a>
-  <a href="https://gitlab.com/zby-zy">
-    <img src="https://img.shields.io/badge/GitLab-lightgray?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab Badge"/>
-  </a>
-  <a href="https://leetcode.com/zby-zy/">
-    <img src="https://img.shields.io/badge/LeetCode-lightgray?style=for-the-badge&logo=leetcode&logoColor=white" alt="GitLab Badge"/>
-  </a>
-</div>-->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=500&size=38&duration=3500&pause=100000&color=4A4E6A&center=true&vCenter=true&width=500&height=70&lines=Zeyneb+Bayrak&repeat=false" />
+</p>
 
+<p align="center">
+  <i>Power Systems · Artificial Intelligence</i>
+</p>
 
-# Hello, World! 👋
+<p align="center">
+  MSc student in Electrical Engineering at Kocaeli University, focusing on the intersection of power systems and artificial intelligence.
+</p>
 
-I'm Zeyneb, an Electrical Engineer with a passion for Power Systems and AI. Welcome to my GitHub playground!
-
-## 🧠 About Me
-
-- 💡 Passionate about Power Systems and AI
-- 🚀 Constantly learning and experimenting with new technologies
-
-## Connect with Me
-
-- 💼 [LinkedIn Profile](https://www.linkedin.com/in/zynbbayrak/)
 <br>
 
-<!--
-# :fire: My Stats
+<p align="center">
+  <img height="140" src="https://github-readme-stats.vercel.app/api?username=zby-zy&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&icon_color=b48aa0&text_color=6b6f8e" />
+  <img height="140" src="https://streak-stats.demolab.com?user=zby-zy&hide_border=true&background=00000000&ring=d9cde6&fire=d99aae&currStreakLabel=8a7aa8&sideLabels=6b6f8e&currStreakNum=4a4e6a&sideNums=4a4e6a&dates=9a9cb0&stroke=e6e0ee" />
+</p>
 
-<div>
-<img src="http://github-readme-streak-stats.herokuapp.com?user=zby-zy&theme=dark&background=000000" width="445"> 
-</div>
--->
-
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:f6d3dc,50:d9cde6,100:b8c0dd&height=4" />
+</p>
